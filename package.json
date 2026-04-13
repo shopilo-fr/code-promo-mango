@@ -1,0 +1,22 @@
+{
+  "name": "code-promo-mango",
+  "version": "1.0.0",
+  "description": "Recuperation automatique de codes promo Mango depuis shopilo.fr",
+  "main": "index.js",
+  "keywords": [
+    "code-promo",
+    "code-promo-mango",
+    "bon-de-reduction-mango",
+    "coupon-mango",
+    "reductions",
+    "shopilo",
+    "coupons"
+  ],
+  "author": "shopilo-fr",
+  "license": "MIT",
+  "homepage": "https://shopilo.fr/reductions/mango.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shopilo-fr/code-promo-mango.git"
+  }
+}
